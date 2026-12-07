@@ -16,8 +16,10 @@ One may opt for the conventional approach of using the pages-gem or the containe
 1. Add the following to your project's Gemfile:  
 
   ```ruby
-  gem 'github-pages', group: :jekyll_plugins
+  gem "github-pages", "~> GITHUB-PAGES-VERSION", group: :jekyll_plugins
   ```
+
+Replace `GITHUB-PAGES-VERSION` with the latest version number, which you can find [on the Releases page](https://github.com/github/pages-gem/releases).
 
 2. Run `bundle install`
 
